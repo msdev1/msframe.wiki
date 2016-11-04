@@ -3,3 +3,6 @@ For Stable releases, such as MSFrame 1.0, bug fixes are provided for 2 years and
 
 # MSFrame 1.0
 Coming Soon
+
+# MSFrame 1.0.1 (BETA)
+Coming Soon
