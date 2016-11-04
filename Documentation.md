@@ -31,6 +31,9 @@ Type Below Code into Terminal<br>
  * Console
  * Exceptions
  * Http
+   * Controllers
+    * Middleware
+    * Model
  * MS
  * Providers
 * bootstrap
@@ -58,14 +61,34 @@ Type Below Code into Terminal<br>
 * vendor
  * bin
  * classpreloader
- * 
- * 
- * 
- * 
- * 
- * 
- * 
- * 
+ * composer
+ * dnoegel
+ * doctrine
+ * fzaninotto
+ * hamcrest
+ * jakub-onderka
+ * jeremeamia
+ * laravel
+ * league
+ * mockery
+ * monolog
+ * mtdowling
+ * myclabs
+ * nesbot
+ * nikic
+ * paragonie
+ * phpdocumentor
+ * phpspec
+ * phpunit
+ * psr
+ * psy
+ * ramsey
+ * sebastian
+ * swiftmailer
+ * symfony
+ * vlucas
+ * webmozart 
+
 
 
 
