@@ -12,15 +12,16 @@ The MSFarme framework has a few system requirements.
 * Mbstring PHP Extension
 * Tokenizer PHP Extension
 * XML PHP Extension
+* GIT install on Linux/on Windows git-cmd must installed
 
 ## Installing MSFrame on Windows Systems
-Click Here => [To Download Zip from Github](https://github.com/msdev1/msframe/archive/Blank-MSFrame.zip)
+Click Here => [https://github.com/msdev1/msframe/archive/Blank-MSFrame.zip](https://github.com/msdev1/msframe/archive/Blank-MSFrame.zip)
 <br>or<br> 
 Type Below Code into cmd.exe<br>
 `git clone https://github.com/msdev1/msframe.git /path/to/desired/folder`
 
 ## Installing MSFrame on Linux/Unix Systems
-Click Here => [To Download Zip from Github](https://github.com/msdev1/msframe/archive/Blank-MSFrame.zip)
-<br>or<br>
+Click Here => [https://github.com/msdev1/msframe/archive/Blank-MSFrame.zip](https://github.com/msdev1/msframe/archive/Blank-MSFrame.zip)
+<br>or<br> 
 Type Below Code into Terminal<br>
 `git clone https://github.com/msdev1/msframe.git /path/to/desired/folder`
