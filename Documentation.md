@@ -25,3 +25,47 @@ Click Here => [https://github.com/msdev1/msframe/archive/Blank-MSFrame.zip](http
 <br>or<br> 
 Type Below Code into Terminal<br>
 `git clone https://github.com/msdev1/msframe.git /path/to/desired/folder`
+
+## Folder Structure 
+* app
+ * Console
+ * Exceptions
+ * Http
+ * MS
+ * Providers
+* bootstrap
+ * cache
+* config
+* database
+ * factories
+ * master
+ * migrations
+ * seeds
+* public
+ * css
+ * js
+ * img
+* resources
+ * assets
+ * lang
+ * views
+* routes
+* storage
+ * app
+ * framework
+ * logs
+* tests
+* vendor
+ * bin
+ * classpreloader
+ * 
+ * 
+ * 
+ * 
+ * 
+ * 
+ * 
+ * 
+
+
+
