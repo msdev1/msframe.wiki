@@ -1,0 +1,26 @@
+# Installation
+
+## Server Requirements
+
+The MSFarme framework has a few system requirements.
+
+**you will need to make sure your server meets the following requirements:**
+
+* PHP >= 5.6.4
+* OpenSSL PHP Extension
+* PDO PHP Extension
+* Mbstring PHP Extension
+* Tokenizer PHP Extension
+* XML PHP Extension
+
+## Installing MSFrame on Windows Systems
+Click Here => [To Download Zip from Github](https://github.com/msdev1/msframe/archive/Blank-MSFrame.zip)
+<br>or<br> 
+Type Below Code into cmd.exe<br>
+`git clone https://github.com/msdev1/msframe.git /path/to/desired/folder`
+
+## Installing MSFrame on Linux/Unix Systems
+Click Here => [To Download Zip from Github](https://github.com/msdev1/msframe/archive/Blank-MSFrame.zip)
+<br>or<br>
+Type Below Code into Terminal<br>
+`git clone https://github.com/msdev1/msframe.git /path/to/desired/folder`
